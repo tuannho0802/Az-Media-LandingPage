@@ -9,7 +9,7 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"az-section az-solutions","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull az-section az-solutions"><!-- wp:group {"className":"az-solutions__grid"} -->
 <div class="wp-block-group az-solutions__grid"><!-- wp:image {"sizeSlug":"large","className":"az-solutions__img"} -->
-<figure class="wp-block-image size-large az-solutions__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-solutions.svg' ) ); ?>" alt="Ảnh minh họa giải pháp (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-solutions__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/solutions-office.jpg' ) ); ?>" alt="Không gian sản xuất và dựng nội dung tại văn phòng AZ Media"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"az-solutions__main"} -->

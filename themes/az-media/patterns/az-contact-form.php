@@ -9,7 +9,7 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"az-section az-contact-form","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull az-section az-contact-form"><!-- wp:group {"className":"az-contact-box"} -->
 <div class="wp-block-group az-contact-box"><!-- wp:image {"sizeSlug":"large","className":"az-contact-box__img"} -->
-<figure class="wp-block-image size-large az-contact-box__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-team.svg' ) ); ?>" alt="Ảnh đội ngũ AZ Media trao đổi với khách hàng (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-contact-box__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-team.jpg' ) ); ?>" alt="Đội ngũ AZ Media sẵn sàng trao đổi cùng bạn"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"az-head az-contact-box__main"} -->

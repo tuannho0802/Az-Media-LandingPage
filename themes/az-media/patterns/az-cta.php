@@ -26,6 +26,10 @@
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact/">Đặt lịch tư vấn</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:image {"sizeSlug":"large","className":"az-cta__media"} -->
+<figure class="wp-block-image size-large az-cta__media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/cta-person.png' ) ); ?>" alt="Chuyên gia tư vấn AZ Media"/></figure>
+<!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

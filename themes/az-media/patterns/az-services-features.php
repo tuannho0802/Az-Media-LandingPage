@@ -10,7 +10,7 @@
 <section class="wp-block-group alignfull az-section az-svc-rows"><!-- wp:group {"className":"az-svc-row "} -->
 <div class="wp-block-group az-svc-row "><!-- wp:group {"className":"az-svc-row__media"} -->
 <div class="wp-block-group az-svc-row__media"><!-- wp:image {"sizeSlug":"large","className":"az-svc-row__img"} -->
-<figure class="wp-block-image size-large az-svc-row__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-team.svg' ) ); ?>" alt="Ảnh minh họa cam kết chất lượng (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-svc-row__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/services-quality.jpg' ) ); ?>" alt="Đội ngũ AZ Media họp triển khai chiến dịch và kiểm soát chất lượng"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 
@@ -58,7 +58,7 @@
 
 <!-- wp:group {"className":"az-svc-row__media"} -->
 <div class="wp-block-group az-svc-row__media"><!-- wp:image {"sizeSlug":"large","className":"az-svc-row__img"} -->
-<figure class="wp-block-image size-large az-svc-row__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-solutions.svg' ) ); ?>" alt="Ảnh minh họa tương tác sâu (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-svc-row__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/services-engagement.jpg' ) ); ?>" alt="Đội ngũ AZ Media tương tác và kết nối cùng khách hàng"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

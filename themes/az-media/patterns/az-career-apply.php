@@ -71,7 +71,7 @@
 <!-- /wp:group -->
 
 <!-- wp:image {"sizeSlug":"large","className":"az-values__img"} -->
-<figure class="wp-block-image size-large az-values__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-team.svg' ) ); ?>" alt="Ảnh minh họa đội ngũ AZ Media đang làm việc cùng nhau (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-values__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-team.jpg' ) ); ?>" alt="Đội ngũ sáng tạo AZ Media"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

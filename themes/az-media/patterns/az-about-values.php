@@ -63,7 +63,7 @@
 <!-- /wp:group -->
 
 <!-- wp:image {"sizeSlug":"large","className":"az-values__img"} -->
-<figure class="wp-block-image size-large az-values__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-solutions.svg' ) ); ?>" alt="Ảnh minh họa giá trị cốt lõi của AZ Media (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-values__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/about-values.jpg' ) ); ?>" alt="Đội ngũ AZ Media thảo luận chiến lược và triển khai dự án"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

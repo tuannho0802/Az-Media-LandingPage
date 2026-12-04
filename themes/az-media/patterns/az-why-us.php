@@ -28,7 +28,7 @@
 <!-- wp:group {"className":"az-why-us__body"} -->
 <div class="wp-block-group az-why-us__body"><!-- wp:group {"className":"az-why-us__media"} -->
 <div class="wp-block-group az-why-us__media"><!-- wp:image {"sizeSlug":"large","className":"az-why-us__img"} -->
-<figure class="wp-block-image size-large az-why-us__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-team.svg' ) ); ?>" alt="Ảnh đội ngũ AZ Media (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-why-us__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/why-us-team.jpg' ) ); ?>" alt="Đội ngũ AZ Media trao đổi chiến lược tại văn phòng"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"az-why-us__stats"} -->

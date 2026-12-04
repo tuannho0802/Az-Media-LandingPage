@@ -25,7 +25,7 @@
 <!-- /wp:group -->
 
 <!-- wp:image {"sizeSlug":"large","className":"az-about-intro__img"} -->
-<figure class="wp-block-image size-large az-about-intro__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/placeholder-team.svg' ) ); ?>" alt="Ảnh đội ngũ AZ Media làm việc cùng nhau (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-about-intro__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/about-intro.jpg' ) ); ?>" alt="Đội ngũ AZ Media tại văn phòng"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 
