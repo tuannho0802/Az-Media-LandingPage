@@ -48,7 +48,7 @@
 
 <!-- wp:group {"className":"az-hero__visual"} -->
 <div class="wp-block-group az-hero__visual"><!-- wp:image {"sizeSlug":"large","className":"az-hero__img"} -->
-<figure class="wp-block-image size-large az-hero__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-visual.svg' ) ); ?>" alt="Minh họa đội ngũ AZ Media (ảnh tạm, thay bằng ảnh thật)"/></figure>
+<figure class="wp-block-image size-large az-hero__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-team.jpg' ) ); ?>" alt="Đội ngũ chuyên gia AZ Media"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"az-hero__card"} -->

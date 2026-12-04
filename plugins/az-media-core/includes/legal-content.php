@@ -47,7 +47,7 @@ function az_core_legal_pages() {
 	};
 
 	$note    = $p( '<em>' . az_core_legal_draft_mark() . ': nội dung do AZ Media soạn để dựng giao diện, chưa qua rà soát pháp lý. Các chỗ trong ngoặc vuông [ ] là thông tin AZ Media cần điền hoặc xác nhận. Xóa đoạn này khi đã duyệt.</em>' );
-	$contact = $p( 'Nếu có thắc mắc về văn bản này, vui lòng liên hệ AZ Media qua email <a href="mailto:hello@azmedia.example">hello@azmedia.example</a> hoặc trang <a href="/contact/">Liên hệ</a>.' );
+	$contact = $p( 'Nếu có thắc mắc về văn bản này, vui lòng liên hệ AZ Media qua email <a href="mailto:marketing@azmedia.me">marketing@azmedia.me</a> hoặc trang <a href="/contact/">Liên hệ</a>.' );
 
 	/* ---------------------------------------------------------------- Chính sách bảo mật */
 	$privacy = $note

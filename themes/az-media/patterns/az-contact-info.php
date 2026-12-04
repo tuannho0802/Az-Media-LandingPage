@@ -28,7 +28,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"az-ctc-card__text"} -->
-<p class="az-ctc-card__text"><a href="tel:+84000000000">+84 000 000 000</a></p>
+<p class="az-ctc-card__text"><a href="tel:+84932550788">0932.550.788</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -42,7 +42,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"az-ctc-card__text"} -->
-<p class="az-ctc-card__text"><a href="mailto:hello@azmedia.example">hello@azmedia.example</a></p>
+<p class="az-ctc-card__text"><a href="mailto:marketing@azmedia.me">marketing@azmedia.me</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
